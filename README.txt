@@ -3,6 +3,7 @@ E33 Visual Accessibility
 A mod for Clair Obscur: Expedition 33, for blind and low vision players.
 It reads the game with your screen reader, plays a sound before every enemy attack, and guides you through the main story.
 
+Do not delete the .txt files in the mod folder. They keep your settings, the attack times the mod learned and your progress. To update, close the game and extract the new version over the old one.
 
 WHAT IT DOES
 
