@@ -6,7 +6,7 @@ It reads the game with your screen reader, plays a sound before every enemy atta
 
 WHAT IT DOES
 
-Screen reader: reads the menus, battles, tutorials, prompts, items, shops, objectives and lines without voice. It works with NVDA. If NVDA is not running, it uses the Windows voice.
+Screen reader: reads the menus, battles, tutorials, prompts, items, shops, objectives, loading tips and lines without voice. It works with NVDA. If NVDA is not running, it uses the Windows voice.
 
 Attack sounds: a sound plays before each enemy hit, so you can parry, dodge or jump by ear. Normal hits, jump attacks and dark (gradient) attacks have different sounds. Jump and dark attacks also have a warning before the sound.
 
@@ -16,7 +16,9 @@ Cutscene and dialogue sounds: a sound plays when a cutscene or a dialogue takes 
 
 Guide: press one button and the camera turns to the way. It covers the main story from the Prologue to the end. It tells you about ropes, grapple points, climbing walls and Expedition Flags. You can also mark a place near you, like a chest, a person or a flag, and the button takes you there. The camera never turns by itself.
 
-Menu in the game: press F8 to change the options, the volume of each sound, the controller buttons and all the keys of the mod.
+Sound navigation: an option to follow the way by ear. Every second, a sound comes from the side of the way: left or right. Turn the camera until it is in the middle, and walk. When the way is behind you, the sound is lower and duller. Choose one of 3 sounds, the time between them and the volume. It is off when you install the mod: press F8, then "Sound Navigation".
+
+Menu in the game: press F8 to change the options, the volume of each sound, the controller buttons and all the keys of the mod. You can use the menu with the keyboard or the controller.
 
 
 WHAT YOU NEED
@@ -27,7 +29,7 @@ https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental-latest
 A controller, or a keyboard and a mouse with side buttons. If your mouse has no side buttons, choose other keys in the menu (F8).
 NVDA is recommended.
 
-The menu of the mod (F8) and some of its keys need the keyboard, also when you play with a controller.
+F8 opens the menu of the mod, also when you play with a controller. You can choose a controller button to open it. Some other keys of the mod need the keyboard.
 
 
 INSTALL
@@ -79,10 +81,9 @@ CONTROLLER
 
 Circle or B: turn the camera to the way to the marked place, or to the mission when nothing is marked.
 Hold Circle or B: hear the direction and distance.
-D-pad left: next place near you.
-Hold D-pad left: change the kind of places (exits, flags, people, items...).
-D-pad right: direction and distance of the marked place, or of the mission when nothing is marked.
-Hold D-pad right: mark or unmark the selected place.
+D-pad left and right: previous and next place near you.
+Hold D-pad left or right: previous and next kind of places (exits, flags, people, items...).
+Hold R3 (press the right stick and hold it): mark or unmark the selected place.
 D-pad up: aim at a target that opens a locked chest.
 D-pad up in battle: the special mechanic of the character.
 Hold D-pad up in battle: your character.
