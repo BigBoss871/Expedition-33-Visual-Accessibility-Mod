@@ -7,13 +7,13 @@ WHAT IT DOES
 
 Screen reader: reads the menus, battles, tutorials, prompts, items, shops, objectives, loading tips and lines without voice. It works with NVDA. If NVDA is not running, it uses the Windows voice. In the menu of the mod, Verbosity can be More or Less. More also says the number of each place ("1 of 6") and tips about the buttons.
 
-Attack sounds: a sound plays before each enemy hit, so you can parry, dodge or jump by ear. Normal hits, jump attacks and dark (gradient) attacks have different sounds. Jump and dark attacks also have a warning before the sound. I tried to add both immersive and easy to distinguish sound effects. You can replace them with your own sound effects by overwriting them in the Sounds folder with the same names.
+Attack sounds: a sound plays before each enemy hit, so you can parry, dodge or jump by ear. Normal hits, jump attacks and dark (gradient) attacks have different sounds. Jump and dark attacks also have a warning before the sound. Some attacks that are hard to hear have a louder sound. I tried to add both immersive and easy to distinguish sound effects. You can replace them with your own sound effects by overwriting them in the Sounds folder with the same names.
 
 Audio Glossary: in the menu of the mod you can listen to every sound and learn what it means.
 
 Cutscene and dialogue sounds: a sound plays when a cutscene or a dialogue takes the control away from you, and another one when you can move again. You can turn them off or change the volume in the menu of the mod.
 
-Guide: press one button and the camera turns to the way. It covers the main story from the Prologue to the end. It tells you about ropes, grapple points, climbing walls and Expedition Flags. The camera never turns by itself. You can also mark a place near you: a chest, a person, a flag... The button then takes you to that place, and goes back to the mission when you arrive. If you leave the path of the story, the guide takes you back to it. In the festival of the Prologue it follows the best order for the festival tokens.
+Guide: press one button and the camera turns to the way. It covers the main story from the Prologue to the end. It tells you about ropes, grapple points, climbing walls and Expedition Flags. The camera never turns by itself, only when you aim with Automatic aim on. You can also mark a place near you: a chest, a person, a flag... The button then takes you to that place, and goes back to the mission when you arrive. If you leave the path of the story, the guide takes you back to it. In the festival of the Prologue it follows the best order for the festival tokens.
 
 Optional areas and side quests: the guide knows the ground of each area. It leads you to chests, people and other places over ropes, climbing walls, grapple points, drops and jumps. When you enter an optional area, the mod says how many objectives are there, but not what they are. The side quests that you started are in the list, with what to do next. Not all the side quests of the game are there yet.
 
@@ -24,6 +24,8 @@ Help with jumps: in some hard places, like the pillars of Flying Waters and the 
 Locked chests: hold Aim and follow the ticks to the target. Another sound plays when the aim is on it: shoot. The mod says how many targets are left.
 
 Weak points: some enemies have a weak point. In battle, hold Aim and follow the ticks to it. When the crosshair is on it, another sound plays and the mod says "Weak point": shoot.
+
+Automatic aim: an option that helps you to aim, in battles and outside them. Aim assist: when you aim, the aim goes to a target and stays on it for 2 seconds, then you aim freely. Aim button: press a button while you aim, and the aim goes to the next target. Weak points come first. It is off when you install the mod: press F8, then Controls, "Automatic aim".
 
 Important enemies: optional bosses are in the list of places as "Important enemy", without their names. The mod tells you when one is near, and warns you when it may be too strong for now.
 
@@ -50,7 +52,7 @@ INSTALL
 1. Install UE4SS in Expedition 33\Sandfall\Binaries\Win64
 2. Download the zip of this mod from the Releases page and extract it into the same folder, Win64
 3. Check that this file exists: Win64\ue4ss\Mods\E33_VisualAccessibility\enabled.txt
-4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.1 loaded. F8 for the mod menu."
+4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.2 loaded. F8 for the mod menu."
 
 To update: close the game and extract the new version over the old one. Your settings are kept.
 To remove the mod: delete the folder E33_VisualAccessibility.
@@ -79,6 +81,7 @@ Numpad 1: change the kind of places (items, people, bosses, exits...).
 Numpad 0: mark or unmark the selected place.
 Numpad 8: go back the way you came.
 Numpad 9: in battle, who plays next.
+Numpad star, or the mouse forward button, while you aim: aim at the next target (when Automatic aim is on Aim button).
 Numpad minus: read the battle menu again.
 F1: in battle, the special mechanic of the character.
 F2: in battle, your character. In the skill tree, the skills connected to the selected one.
@@ -99,6 +102,7 @@ D-pad up in battle: the special mechanic of the character.
 Hold D-pad up in battle: your character.
 D-pad down in battle: the enemies.
 Hold D-pad down in battle: who plays next.
+D-pad up while you aim: aim at the next target (when Automatic aim is on Aim button).
 
 The buttons of the guide work only when you walk around freely, never in battles, dialogues or menus.
 
