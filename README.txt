@@ -21,7 +21,11 @@ The Continent: the guide works on foot, with Esquie through rocks and water, and
 
 Help with jumps: in some hard places, like the pillars of Flying Waters and the obstacle course of the Gestral Beach, you cannot walk off the edge, and you land on the next part. You can turn it off.
 
-Locked chests: hold Aim and follow the ticks to the target. Another sound plays when the aim is on it: shoot.
+Locked chests: hold Aim and follow the ticks to the target. Another sound plays when the aim is on it: shoot. The mod says how many targets are left.
+
+Weak points: some enemies have a weak point. In battle, hold Aim and follow the ticks to it. When the crosshair is on it, another sound plays and the mod says "Weak point": shoot.
+
+Important enemies: optional bosses are in the list of places as "Important enemy", without their names. The mod tells you when one is near, and warns you when it may be too strong for now.
 
 Sound navigation: an option to follow the way by ear. Every second, a sound comes from the side of the way: left or right. Turn the camera until it is in the middle, and walk. When the way is behind you, the sound is lower and duller. Choose one of 3 sounds, the time between them and the volume. It is off when you install the mod: press F8, then "Sound Navigation".
 
@@ -46,7 +50,7 @@ INSTALL
 1. Install UE4SS in Expedition 33\Sandfall\Binaries\Win64
 2. Download the zip of this mod from the Releases page and extract it into the same folder, Win64
 3. Check that this file exists: Win64\ue4ss\Mods\E33_VisualAccessibility\enabled.txt
-4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.0 loaded. F8 for the mod menu."
+4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.1 loaded. F8 for the mod menu."
 
 To update: close the game and extract the new version over the old one. Your settings are kept.
 To remove the mod: delete the folder E33_VisualAccessibility.
@@ -71,7 +75,7 @@ Hold the mouse forward button: hear the direction and distance.
 Mouse back button: direction and distance of the marked place, or of the mission when nothing is marked.
 Numpad 2: follow the story. With a person as the target, press it twice for the next person.
 Numpad 4 and 6: previous and next place near you.
-Numpad 1: change the kind of places (exits, flags, people, items...).
+Numpad 1: change the kind of places (items, people, bosses, exits...).
 Numpad 0: mark or unmark the selected place.
 Numpad 8: go back the way you came.
 Numpad 9: in battle, who plays next.
@@ -89,7 +93,7 @@ CONTROLLER
 Circle or B: turn the camera to the way to the marked place, or to the mission when nothing is marked.
 Hold Circle or B: hear the direction and distance.
 D-pad left and right: previous and next place near you.
-Hold D-pad left or right: previous and next kind of places (exits, flags, people, items...).
+Hold D-pad left or right: previous and next kind of places (items, people, bosses, exits...).
 Hold R3 (press the right stick and hold it): mark or unmark the selected place.
 D-pad up in battle: the special mechanic of the character.
 Hold D-pad up in battle: your character.
