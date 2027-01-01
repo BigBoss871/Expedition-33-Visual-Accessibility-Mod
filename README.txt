@@ -13,17 +13,19 @@ Audio Glossary: in the menu of the mod you can listen to every sound and learn w
 
 Cutscene and dialogue sounds: a sound plays when a cutscene or a dialogue takes the control away from you, and another one when you can move again. You can turn them off or change the volume in the menu of the mod.
 
-Guide: press one button and the camera turns to the way. It covers the main story from the Prologue to the end. It tells you about ropes, grapple points, climbing walls and Expedition Flags. The camera never turns by itself, only when you aim with Automatic aim on. You can also mark a place near you: a chest, a person, a flag... The button then takes you to that place, and goes back to the mission when you arrive. If you leave the path of the story, the guide takes you back to it. In the festival of the Prologue it follows the best order for the festival tokens.
+Guide: press one button and the camera turns to the way. It covers the main story from the Prologue to the end. It tells you about ropes, grapple points, climbing walls and Expedition Flags. The camera never turns by itself, only when you aim with Automatic aim on. You can also mark a place near you: a chest, a person, a flag... The button then takes you to that place, and goes back to the mission when you arrive. If you leave the path of the story, the guide takes you back to it. In the Prologue it follows the best order to talk to people. When you finish the story, the mod tells you how to go on playing.
 
 Optional areas and side quests: the guide knows the ground of each area. It leads you to chests, people and other places over ropes, climbing walls, grapple points, drops and jumps. When you enter an optional area, the mod says how many objectives are there, but not what they are. The side quests that you started are in the list, with what to do next. Not all the side quests of the game are there yet.
 
-The Continent: the guide works on foot, with Esquie through rocks and water, and flying. Places where you never were are "Unknown" until you come to their door.
+The Continent: the guide works on foot and with every way of travelling that you unlock during the story. It always leads you to your objective, no matter how far away you are. Places where you never were are "Unknown" until you come to their door.
 
-Help with jumps: in some hard places, like the pillars of Flying Waters and the obstacle course of the Gestral Beach, you cannot walk off the edge, and you land on the next part. You can turn it off.
+Help with jumps: in some hard places, like narrow ways, moving platforms and gaps between pillars, you cannot walk off the edge, and you land on the next part. You can turn it off.
+
+Chests and items on the way (experimental): an option for the main story. When a chest is near, the guide button leads you to it, and then back to the story. It is new and it can make mistakes. It is off when you install the mod: press Numpad dot, or D-pad down outside battles, to turn it on or off.
 
 Locked chests: hold Aim and follow the ticks to the target. Another sound plays when the aim is on it: shoot. The mod says how many targets are left.
 
-Weak points: some enemies have a weak point. In battle, hold Aim and follow the ticks to it. When the crosshair is on it, another sound plays and the mod says "Weak point": shoot.
+Weak points: some enemies have a weak point. In battle, hold Aim and follow the ticks to it. When the crosshair is on it, another sound plays and the mod says "Weak point": shoot. Some enemies have targets around them: the mod leads you to those too, and says how many are left.
 
 Automatic aim: an option that helps you to aim, in battles and outside them. Aim assist: when you aim, the aim goes to a target and stays on it for 2 seconds, then you aim freely. Aim button: press a button while you aim, and the aim goes to the next target. Weak points come first. It is off when you install the mod: press F8, then Controls, "Automatic aim".
 
@@ -52,7 +54,7 @@ INSTALL
 1. Install UE4SS in Expedition 33\Sandfall\Binaries\Win64
 2. Download the zip of this mod from the Releases page and extract it into the same folder, Win64
 3. Check that this file exists: Win64\ue4ss\Mods\E33_VisualAccessibility\enabled.txt
-4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.2 loaded. F8 for the mod menu."
+4. Start the game. You should hear "Expedition 33 Visual Accessibility 0.6.21 loaded. F8 for the mod menu."
 
 To update: close the game and extract the new version over the old one. Your settings are kept.
 To remove the mod: delete the folder E33_VisualAccessibility.
